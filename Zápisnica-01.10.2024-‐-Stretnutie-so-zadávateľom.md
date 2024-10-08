@@ -1,5 +1,6 @@
 <h1> Stretnutie so zadávateľom - 01.10.2024</h1>
 Pritomni: Michal	Jaroš, Jakub	Fraňo, Filip	Kotoč, Eva Ivanusyková, [Ján Pastorek]
+
 Na stretnutí sme si vysvetlili pojem metamatematiky. Začali sme sa rozprávať o požiadavkach na aplikáciu. Z toho vzišli nasledujúce požiadavky.
 <h2> Funkcionalita</h2>
 <UL>
