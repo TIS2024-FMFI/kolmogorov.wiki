@@ -3,13 +3,17 @@ Pritomni: Michal	Jaroš, Jakub	Fraňo, Filip	Kotoč, Eva Ivanusyková, [Ján Pas
 
 Na stretnutí sme si vysvetlili pojem metamatematiky. Začali sme sa rozprávať o požiadavkach na aplikáciu. Z toho vzišli nasledujúce požiadavky.
 <h2> Funkcionalita</h2>
+aplikácia je zložená z dvoch hlavných častí, grafická časť, kde si používateľ dokáže pozerať vyzuálnu stránku, kde je zobrazený graf. Na druhej strane je vyhľadávanie tvrdení, kde vieme vyhľadať jedbnotlivé tvrdenia. 
 <UL>
  <LI>Extrahovanie axióm z metamath databázy</LI>
  <LI>Vizualizácia prepojenia axióm formou grafu</LI>
  <LI>Zaznačovanie a vyhľadávanie axióm, pre lepšiu orientáciu</LI>
- <LI>Zobrazenie súvislostí, medzi zvolenými vetami</LI>
-<LI>Export vygenerovaného grafu</LI>
+ <LI>Zobrazenie informácií o zakliknutom tvrdení v ďalšom okne</LI>
+ <LI>Zobrazenie prieniku, medzi viacerími teóriami (farebne)</LI>
+ <LI>Export vygenerovaného grafu aj všetkých info</LI>
+ <LI>Import už exportovaného grafu aj všetkých info</LI>
 </UL>
+inšpirácia: https://plotly.com/python/network-graphs/
 <h2> Používatelia</h2>
 Z pokynov sa domnievame, že nebude väčšie množstvo typov používateľov. Jeden bude môcť využívať plnú funkcionalitu aplikácie.
 
