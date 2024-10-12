@@ -5,8 +5,8 @@ Na stretnutí sme si vysvetlili pojem metamatematiky. Začali sme sa rozprávať
 <h2> Funkcionalita</h2>
 aplikácia je zložená z dvoch hlavných častí, grafická časť, kde si používateľ dokáže pozerať vyzuálnu stránku, kde je zobrazený graf. Na druhej strane je vyhľadávanie tvrdení, kde vieme vyhľadať jedbnotlivé tvrdenia. 
 <UL>
- <LI>Extrahovanie axióm z metamath databázy</LI>
- <LI>Vizualizácia prepojenia axióm formou grafu</LI>
+ <LI>Extrahovanie tvrdení z metamath databázy</LI>
+ <LI>Vizualizácia prepojenia všetkých tvrdení formou grafu</LI>
  <LI>Zaznačovanie a vyhľadávanie axióm, pre lepšiu orientáciu</LI>
  <LI>Zobrazenie informácií o zakliknutom tvrdení v ďalšom okne</LI>
  <LI>Zobrazenie prieniku, medzi viacerími teóriami (farebne)</LI>
