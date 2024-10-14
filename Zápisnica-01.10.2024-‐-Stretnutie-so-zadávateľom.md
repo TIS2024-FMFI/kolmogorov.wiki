@@ -7,7 +7,7 @@ aplikácia je zložená z dvoch hlavných častí, grafická časť, kde si pou�
 <UL>
  <LI>Extrahovanie tvrdení z metamath databázy</LI>
  <LI>Vizualizácia prepojenia všetkých tvrdení formou grafu</LI>
- <LI>Zaznačovanie a vyhľadávanie axióm, pre lepšiu orientáciu</LI>
+ <LI>Zaznačovanie a vyhľadávanie tvrdení, pre lepšiu orientáciu</LI>
  <LI>Zobrazenie informácií o zakliknutom tvrdení v ďalšom okne</LI>
  <LI>Zobrazenie prieniku, medzi viacerími teóriami (farebne)</LI>
  <LI>Export vygenerovaného grafu aj všetkých info</LI>
